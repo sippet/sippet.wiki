@@ -1,3 +1,5 @@
+This documentation was based on the same Chrome instructions:[https://code.google.com/p/chromium/wiki/AndroidBuildInstructions Build instructions for Chromium for Android].
+
 = Android Build Instructions =
 
 '''NOTE:''' this guide is closely related to the original [https://code.google.com/p/chromium/wiki/AndroidBuildInstructions Android Build Instructions], from Google Chromium.
