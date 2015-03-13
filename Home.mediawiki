@@ -49,14 +49,14 @@ These projects are as follows:
 * '''url''': Google's open source URL parsing and canonicalization library. This is pulled directly from Chromium's repository.
 * '''v8''': The V8 Javascript library. This is pulled directly from Google Code's Subversion repository.
 * '''sippet''': The main sippet sources are stored here.
-  * '''base''': Common code shared among the Sippet sources.
-  * '''build''': Contains the header file automatically generated containing the Sippet version data.
-  * '''message''': SIP message, request, response, parser, builders and other message parts.
-  * '''transport''': The Sippet Network Layer class is located here, as well as the Chromium network adapters.
-  * '''ua''': Contains the SIP User Agent class, which is responsible for dialogs management and SIP requests authentication.
-  * '''uri''': Sippet URI extends the Google's URL parser and canonicalization library for handling SIP URI's.
-  * '''examples''': Some Sippet examples are located here.
-  * '''test''': Base sources used for testing Sippet. For instance, a standalone server using PJSIP (used for compatibility tests) is located here.
+** '''base''': Common code shared among the Sippet sources.
+** '''build''': Contains the header file automatically generated containing the Sippet version data.
+** '''message''': SIP message, request, response, parser, builders and other message parts.
+** '''transport''': The Sippet Network Layer class is located here, as well as the Chromium network adapters.
+** '''ua''': Contains the SIP User Agent class, which is responsible for dialogs management and SIP requests authentication.
+** '''uri''': Sippet URI extends the Google's URL parser and canonicalization library for handling SIP URI's.
+** '''examples''': Some Sippet examples are located here.
+** '''test''': Base sources used for testing Sippet. For instance, a standalone server using PJSIP (used for compatibility tests) is located here.
 
 '''Notes''' Sippet has some issues you should be aware of:
 
