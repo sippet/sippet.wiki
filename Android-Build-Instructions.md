@@ -1,4 +1,4 @@
-This documentation was based on the same Chrome instructions: [https://code.google.com/p/chromium/wiki/AndroidBuildInstructions Build instructions for Chromium for Android].
+This documentation was based on the same Chrome instructions: [Build instructions for Chromium for Android](https://code.google.com/p/chromium/wiki/AndroidBuildInstructions).
 
 # Android Build Instructions
 
