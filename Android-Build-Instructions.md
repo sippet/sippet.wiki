@@ -16,7 +16,7 @@ You'll likely need to do:
     ~/sippet$ echo "target_os = ['android']" >> .gclient && gclient sync
 
 
-## Configure GYP ==
+## Configure GYP
 
 GYP is the meta-makefile system used in Sippet to generate build files for the various platforms (ninja in the case of Android). Next to the .gclient file, create a file called sippet.gyp_env with the following contents:
 
