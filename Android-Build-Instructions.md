@@ -6,7 +6,7 @@ This documentation was based on the same Chrome instructions: [Build instruction
 
 ## Prerequisites
 
-A **Linux 64-bit build machine** (Ubuntu 64-bit is recommended) capable of building Sippet for Linux (see [How To Compile][]). Other (Mac/Windows) platforms are not supported for Android.
+A **Linux 64-bit build machine** (Ubuntu 64-bit is recommended) capable of building Sippet for Linux (see [How To Compile](How-to-compile)). Other (Mac/Windows) platforms are not supported for Android.
 
 
 ## Get the code
