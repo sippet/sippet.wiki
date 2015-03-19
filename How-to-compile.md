@@ -1,16 +1,16 @@
 This documentation was based on the same Chrome instructions: [Windows](http://dev.chromium.org/developers/how-tos/build-instructions-windows), [Mac OS X](http://code.google.com/p/chromium/wiki/MacBuildInstructions), [Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructions), [Android](http://code.google.com/p/chromium/wiki/AndroidBuildInstructions), and [iOS](http://dev.chromium.org/developers/how-tos/build-instructions-ios)
 
-= Building Sippet =
+# Building Sippet
 
-== Install depot_tools ==
+## Install depot_tools
 
 Follow the documentation from Chromium build:
 http://dev.chromium.org/developers/how-tos/install-depot-tools.
 
 
-== Checkout the sources ==
+## Checkout the sources
 
-=== Windows ===
+### Windows
 
 Create a directory to hold your source code. This example assumes c:\sippet, but other names are fine.
 
@@ -34,7 +34,7 @@ There is an extra environment variable to set, if you're not a Google developer 
 
 Now, to download the initial code, update your checkout as described in next section.
 
-=== Linux ===
+### Linux
 
 Pick a directory for your build.  We will call this directory ~/sippet below.
 
@@ -46,7 +46,7 @@ Check out the code:
 To download the initial code, update your checkout as described in next
 section.
 
-=== Mac OSX ===
+### Mac OSX
 
 Create a directory to hold the code.  This example assumes the directory is ~/sippet, but other names are fine.  Note that if you have FileVault enabled, you'll want to either disable it or put the code in a folder outside the home directory, as otherwise Xcode will be very slow or hang.  You also probably want to disable Spotlight indexing for that folder (System Preferences -> Spotlight -> mark the folder as private).
 
@@ -58,7 +58,7 @@ From a shell in the Terminal, execute the following commands:
 To download the initial code, update your checkout as described in next section.
 
 
-== Update to the latest revision ==
+## Update to the latest revision
 
 The first time you execute gclient, there will be a delay (a minute or so) while it updates the depot tools.
 
@@ -73,14 +73,14 @@ To update to a specific revision, use
 and the DEPS file will make sure you get the other directories in their
 matching forms.
 
-=== Linux build requisites ===
+### Linux build requisites
 
 Just run:
 
     ./src/build/install-build-deps.sh
 
 
-== Create the build ==
+## Create the build
 
 The build is created using gclient 'runhooks' command:
 
@@ -88,7 +88,7 @@ The build is created using gclient 'runhooks' command:
 
 This will generate the build, usually for Ninja.
 
-== Compile ==
+## Compile
 
 Now that you have the build set up, just start compiling. Typically, on any operating system, you would do just:
 
@@ -97,21 +97,21 @@ Now that you have the build set up, just start compiling. Typically, on any oper
 Take a coffee. The output will be located in src/out/Release.
 
 
-= Building 64-bit Sippet =
+# Building 64-bit Sippet
 
-== Linux ==
+## Linux
 
 Run the following command prior to 'gclient runhooks':
 
     echo "{ 'GYP_DEFINES': 'target_arch=x64', }" > sippet.gyp_env
 
-== Mac OS X ==
+## Mac OS X
 
 Run the following command prior to 'gclient runhooks':
 
     echo "{ 'GYP_DEFINES': 'target_arch=x64 host_arch=x64', }" > sippet.gyp_env
 
-== Windows ==
+## Windows
 
 Run the following command prior to 'gclient runhooks':
 
