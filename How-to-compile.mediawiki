@@ -19,25 +19,25 @@ Create a directory to hold your source code. This example assumes c:\sippet, but
 
 In a shell window, execute the following commands:
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 cd c:\sippet
 gclient config --name=src git://github.com/sippet/sippet.git
-</code>
+</syntaxhighlight>
 
 If you intend to use Visual Studio 2013, do the following before the next commands:
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 set GYP_GENERATORS=ninja,msvs-ninja
 set GYP_MSVS_VERSION=2013
-</code>
+</syntaxhighlight>
 
 '''Note:''' The generator 'msvs' is not supported anymore, so stick to 'msvs-ninja', and don't forget to add depot_tools to your Visual Studio path before executing it.
 
 There is an extra environment variable to set, if you're not a Google developer (otherwise I assume you know what to do at this point):
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 set DEPOT_TOOLS_WIN_TOOLCHAIN=0
-</code>
+</syntaxhighlight>
 
 Now, to download the initial code, update your checkout as described in next section.
 
@@ -47,10 +47,10 @@ Pick a directory for your build.  We will call this directory ~/sippet below.
 
 Check out the code:
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 cd ~/sippet
 gclient config --name=src git://github.com/sippet/sippet.git
-</code>
+</syntaxhighlight>
 
 To download the initial code, update your checkout as described in next
 section.
@@ -61,10 +61,10 @@ Create a directory to hold the code.  This example assumes the directory is ~/si
 
 From a shell in the Terminal, execute the following commands: 
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 cd ~/sippet
 gclient config --name=src git://github.com/sippet/sippet.git
-</code>
+</syntaxhighlight>
 
 To download the initial code, update your checkout as described in next section.
 
@@ -75,15 +75,15 @@ The first time you execute gclient, there will be a delay (a minute or so) while
 
 In a shell window, execute the following commands:
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 gclient sync
-</code>
+</syntaxhighlight>
 
 To update to a specific revision, use
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 gclient sync --revision trunk@####
-</code>
+</syntaxhighlight>
 
 and the DEPS file will make sure you get the other directories in their
 matching forms.
@@ -92,18 +92,18 @@ matching forms.
 
 Just run:
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 ./src/build/install-build-deps.sh
-</code>
+</syntaxhighlight>
 
 
 == Create the build ==
 
 The build is created using gclient 'runhooks' command:
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 gclient runhooks
-</code>
+</syntaxhighlight>
 
 This will generate the build, usually for Ninja.
 
@@ -111,9 +111,9 @@ This will generate the build, usually for Ninja.
 
 Now that you have the build set up, just start compiling. Typically, on any operating system, you would do just:
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 ninja -C src/out/Release
-</code>
+</syntaxhighlight>
 
 Take a coffee. The output will be located in src/out/Release.
 
@@ -124,24 +124,24 @@ Take a coffee. The output will be located in src/out/Release.
 
 Run the following command prior to 'gclient runhooks':
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 echo "{ 'GYP_DEFINES': 'target_arch=x64', }" > sippet.gyp_env
-</code>
+</syntaxhighlight>
 
 == Mac OS X ==
 
 Run the following command prior to 'gclient runhooks':
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 echo "{ 'GYP_DEFINES': 'target_arch=x64 host_arch=x64', }" > sippet.gyp_env
-</code>
+</syntaxhighlight>
 
 == Windows ==
 
 Run the following command prior to 'gclient runhooks':
 
-<code language="xml">
+<syntaxhighlight lang="xml">
 echo "{ 'GYP_DEFINES': 'target_arch=x64', }" > sippet.gyp_env
-</code>
+</syntaxhighlight>
 
 Build either the Release_x64 or Debug_x64 target using ninja (e.g. "ninja -C src\out\Debug_x64").
